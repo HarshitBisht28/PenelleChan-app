@@ -1,0 +1,52 @@
+body{
+    background-image:url("backgroundPenelle.png");
+    
+}
+
+#myChat{
+    font-family: 'Patrick Hand', 'Quicksand', sans-serif;
+    width: 300px;
+    height: 200px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 2px solid pink;
+    border-radius: 20px;
+    
+}
+
+#myH1{
+    position: absolute;
+    left:15px
+}
+
+
+#messages {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 50px;
+    overflow-y: auto;
+    padding: 10px;
+}
+
+
+
+
+#myInput{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 50px;
+    display: flex;
+    padding: 5px;
+    background-color: #ddd;
+    border-radius: 20px;
+}
+
+#myInput:focus{
+    outline: none;
+}
